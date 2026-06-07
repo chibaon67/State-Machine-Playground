@@ -3,6 +3,10 @@ public class Banana {
     public enum State{
         PEELED, UNPEELED
     }
+
+    public Banana(){
+        bananaState = State.UNPEELED;
+    }
     public void peelBanana(){
         bananaState = State.PEELED;
     }

@@ -1,22 +1,29 @@
 public class TrafficLight {
     private State TrafficLightState = State.OFF;
     private String faultReason = "";
-    public enum State{
+    public enum State
+    {
     OFF,
     RED,
     YELLOW,
     GREEN,
     FAULT
     }
-    public void turnOn(){
-        if(TrafficLightState==State.OFF){
+
+
+    
+    public void turnOn(){   //Event
+        if(TrafficLightState==State.OFF){ //Transition
             TrafficLightState=State.RED;
         }
     }
     public void turnOff(){
-        if(TrafficLightState!=State.OFF){
+        if(TrafficLightState!=State.OFF){ //Transition
             TrafficLightState=State.OFF;
         }
+    }
+    public State returnState(){
+        return TrafficLightState;
     }
     public void startGoing(){
         if(TrafficLightState==State.RED){

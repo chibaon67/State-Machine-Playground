@@ -1,4 +1,6 @@
 public class Microwave {
+
+    
     private State currentState = State.IDLE;     //field
     public enum State{
         IDLE,
@@ -35,6 +37,11 @@ public class Microwave {
         dyson.doneCooking();
         dyson.openDoor();
         dyson.printState();
+
+
+        Banana chiquita = new Banana();
+        chiquita.peelBanana();
+        chiquita.printState();
 }
 }
 
